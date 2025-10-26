@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portofolio Kuliner Nusantara</title>
+    <link rel="stylesheet" href="style.css"> 
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+
+    <header class="main-header">
+        <div class="container">
+            <h1>Portofolio Kuliner Nusantara</h1>
+            <p>Menjelajahi makanan & minuman khas dari Sabang sampai Merauke</p>
+            <nav class="main-nav">
+                <ul>
+                    <li><a class="nav-item-frame" href="#home">Home</a></li>
+                    <li><a class="nav-item-frame" href="#galeri">Galeri</a></li>
+                    <li><a class="nav-item-frame" href="#daerah">Daerah</a></li>
+                    <li><a class="nav-item-frame" href="#resep">Resep</a></li>
+                    <li><a class="nav-item-frame" href="#kontak">Kontak</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container content-area">
+
+        <section id="home" class="welcome-section welcome-frame">
+            <div class="welcome-card">
+                <h2>Selamat Datang di Dapur Nusantara! 🍜</h2>
+                <p>Siap menjelajahi dunia kuliner Indonesia?
+Temukan hidangan otentik dari berbagai daerah, kenali asal-usulnya, dan coba resep praktis yang bisa kamu buat sendiri.
+Saatnya membawa cita rasa Nusantara ke dapurmu!</p>
+            </div>
+
+            <div class="search-filter-area-frame"> 
+                <div class="search-input-wrapper">
+                    <i class="fas fa-search search-icon"></i>
+                    <input type="text" placeholder="Search...">
+                </div>
+                <div class="filter-buttons">
+                    <button class="active">Semua</button>
+                    <button>Makanan</button>
+                    <button>Minuman</button>
+                </div>
+            </div>
+        </section>
+
+        <section id="galeri" class="gallery-section">
+            <h2>Galeri Kuliner</h2>
+            <div class="gallery-grid">
+                
+                <div class="gallery-item" data-category="makanan"><div class="image-placeholder rendang-bg"></div><div class="item-info"><h3>Rendang</h3><p class="origin">Masakan khas Minangkabau yang dimasak berjam-jam dengan santan dan rempah hingga mengering. Merupakan hidangan wajib upacara adat.</p><span class="region">Sumatera Barat</span></div></div>
+                <div class="gallery-item" data-category="makanan"><div class="image-placeholder gudeg-bg"></div><div class="item-info"><h3>Gudeg</h3><p class="origin">Makanan unik dari nangka muda yang dimasak dengan santan dan gula merah. Proses masaknya lambat, menghasilkan rasa manis legit dan warna cokelat.</p><span class="region">Yogyakarta</span></div></div>
+                <div class="gallery-item" data-category="makanan"><div class="image-placeholder pempek-bg"></div><div class="item-info"><h3>Pempek</h3><p class="origin">Makanan berbahan dasar ikan dan sagu yang disajikan dengan kuah cuka (cuko) hitam pedas, asam, dan manis. Sangat populer sebagai jajanan.</p><span class="region">Palembang</span></div></div>
+                <div class="gallery-item" data-category="makanan"><div class="image-placeholder satelilit-bg"></div><div class="item-info"><h3>Sate Lilit</h3><p class="origin">Sate unik di mana daging cincang (biasanya ikan atau ayam) dicampur bumbu basa genep, lalu dililitkan pada batang serai sebelum dipanggang.</p><span class="region">Bali</span></div></div>
+                <div class="gallery-item" data-category="makanan"><div class="image-placeholder cotomakassar-bg"></div><div class="item-info"><h3>Coto Makassar</h3><p class="origin">Sup daging berkuah kental dari jeroan sapi yang kaya rempah (40 macam bumbu). Umumnya dimakan bersama ketupat atau buras.</p><span class="region">Sulawesi Selatan</span></div></div>
+                <div class="gallery-item" data-category="makanan"><div class="image-placeholder nasigoreng-bg"></div><div class="item-info"><h3>Nasi Goreng</h3><p class="origin">Salah satu hidangan nasi yang dimasak dengan bumbu, kecap, telur, dan lauk lainnya. Dikenal karena kesederhanaan dan cita rasanya yang universal.</p><span class="region">DKI Jakarta</span></div></div>
+                
+                <div class="gallery-item" data-category="minuman"><div class="image-placeholder sarabba-bg"></div><div class="item-info"><h3>Sarabba</h3><p class="origin">Minuman tradisional Makassar yang terbuat dari jahe, gula aren, santan, dan kuning telur (opsional). Populer sebagai penambah stamina.</p><span class="region">Sulawesi Selatan</span></div></div>
+                <div class="gallery-item" data-category="minuman"><div class="image-placeholder wedanguwuh-bg"></div><div class="item-info"><h3>Wedang Uwuh</h3><p class="origin">Minuman tradisional Yogyakarta berbahan dasar rempah-rempah seperti jahe, kayu secang (memberi warna merah), cengkeh, dan gula batu. Disajikan hangat.</p><span class="region">Yogyakarta</span></div></div>
+                <div class="gallery-item" data-category="minuman"><div class="image-placeholder wedangronde-bg"></div><div class="item-info"><h3>Wedang Ronde</h3><p class="origin">Minuman jahe hangat dengan isian bola-bola ketan (ronde) berisi kacang, irisan roti, kolang-kaling, dan kacang sangrai. Sangat populer di Jawa.</p><span class="region">Jawa</span></div></div>
+                <div class="gallery-item" data-category="minuman"><div class="image-placeholder bajigur-bg"></div><div class="item-info"><h3>Bajigur</h3><p class="origin">Minuman tradisional Sunda dari gula aren, santan, dan jahe. Populer sebagai penghangat tubuh di daerah pegunungan.</p><span class="region">Jawa Barat</span></div></div>
+                <div class="gallery-item" data-category="minuman"><div class="image-placeholder espisangijo-bg"></div><div class="item-info"><h3>Es Pisang Ijo</h3><p class="origin">Hidangan penutup manis dari pisang yang dibungkus adonan tepung berwarna hijau, disajikan dengan bubur sumsum, sirup, dan es serut.</p><span class="region">Sulawesi Selatan</span></div></div>
+                <div class="gallery-item" data-category="minuman"><div class="image-placeholder escendol-bg"></div><div class="item-info"><h3>Es Cendol</h3><p class="origin">Minuman segar berisi cendol (tepung beras berwarna hijau), santan, gula merah cair, dan es serut. Populer di seluruh Asia Tenggara.</p><span class="region">Jawa Barat</span></div></div>
+                
+            </div>
+        </section>
+        
+        <section id="daerah" class="region-section beauty-section">
+            <div class="section-card">
+                <h2>Daerah & Contoh Kuliner 🇮🇩</h2>
+                <p>Jelajahi keanekaragaman kuliner berdasarkan pulau. Klik nama pulau di bawah ini untuk menemukan hidangan khasnya:</p>
+                <div class="region-pills">
+                    <span class="pill">Sumatra</span>
+                    <span class="pill">Jawa</span>
+                    <span class="pill">Kalimantan</span>
+                    <span class="pill">Sulawesi</span>
+                    <span class="pill">Bali & Nusa Tenggara</span>
+                    <span class="pill">Maluku</span>
+                    <span class="pill">Papua</span>
+                </div>
+            </div>
+        </section>
+        
+        <section id="resep" class="recipe-section beauty-section">
+            <div class="section-card recipe-card-modified">
+                <h2>Dapur Resep Singkat 👨‍🍳📝</h2>
+                <p>Ingin mencoba memasak hidangan Nusantara? Pilih resep di bawah ini untuk melihat panduan langkah demi langkah yang mudah diikuti:</p>
+                <ul class="recipe-list">
+                    <li><a href="#resep-detail" onclick="showRecipe('rendang')">Resep Rendang Daging Sapi Bumbu Komplit</a></li>
+                    <li><a href="#resep-detail" onclick="showRecipe('gudeg')">Cara Mudah Membuat Gudeg Nangka Muda Khas Jogja</a></li>
+                    <li><a href="#resep-detail" onclick="showRecipe('pempek')">Langkah-Langkah Membuat Pempek Kapal Selam Asli Palembang</a></li>
+                    <li><a href="#resep-detail" onclick="showRecipe('satelilit')">Resep Sate Lilit Ikan Laut Khas Bali</a></li>
+                    <li><a href="#resep-detail" onclick="showRecipe('coto')">Bumbu Khas Coto Makassar yang Kaya Rasa</a></li>
+                    <li><a href="#resep-detail" onclick="showRecipe('nasigoreng')">Resep Nasi Goreng Kampung Pedas dan Gurih</a></li>
+                    <li><a href="#resep-detail" onclick="showRecipe('sarabba')">Cara Membuat Minuman Sarabba Khas Makassar</a></li>
+                    <li><a href="#resep-detail" onclick="showRecipe('wedanguwuh')">Resep Minuman Hangat Wedang Uwuh Khas Jogja</a></li>
+                    <li><a href="#resep-detail" onclick="showRecipe('wedangronde')">Cara Membuat Wedang Ronde Komplit dan Hangat</a></li>
+                    <li><a href="#resep-detail" onclick="showRecipe('bajigur')">Resep Bajigur Hangat Khas Sunda</a></li>
+                    <li><a href="#resep-detail" onclick="showRecipe('espisangijo')">Resep Es Pisang Ijo Autentik Makassar</a></li>
+                    <li><a href="#resep-detail" onclick="showRecipe('escendol')">Resep Es Cendol Gula Merah Kental</a></li>
+                </ul>
+                
+                <div id="resep-detail" class="recipe-detail-box">
+                    <p>Silakan klik salah satu nama resep di atas untuk melihat langkah-langkahnya.</p>
+                </div>
+            </div>
+        </section>
+        
+        <section id="kontak" class="contact-section beauty-section">
+            <div class="section-card contact-card">
+                <h2>Hubungi Kami ✉️</h2>
+                <div class="contact-info-grid">
+                    <p>Email: <b>kulinerindonesia@gmail.com</b></p>
+                    <p>Instagram: <b>@kuliner_nusantara</b></p>
+                    <p>TikTok: <b>@kuliner.tiktok</b></p>
+                    <p>X (Twitter): <b>@kuliner_tweet</b></p>
+                    <p>Facebook: <b>Kuliner Nusantara Official</b></p>
+                </div>
+                
+                <div class="social-icons">
+                    <a href="#" target="_blank"><i class="fab fa-instagram"></i></a>
+                    <a href="#" target="_blank"><i class="fab fa-tiktok"></i></a>
+                    <a href="#" target="_blank"><i class="fab fa-twitter"></i></a>
+                    <a href="#" target="_blank"><i class="fab fa-facebook-f"></i></a>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="main-footer">
+        <div class="container">
+            <p>&copy; 2025 Kuliner Indonesia | Dibuat oleh Meily Nailatul Affa</p>
+        </div>
+    </footer>
+    
+    <script>
+        function showRecipe(dish) {
+            const detailBox = document.getElementById('resep-detail');
+            let content = '';
+            
+            switch (dish) {
+                // --- RESEP MAKANAN ---
+                case 'rendang':
+                    content = '<h3>Rendang Daging Sapi (Step-by-Step)</h3><ol><li>Siapkan daging (1 kg) dan bumbu halus (bawang, cabai, kunyit, jahe, lengkuas).</li><li>Masak santan murni hingga mendidih. Masukkan serai, daun kunyit, dan daun jeruk.</li><li>Masukkan bumbu halus dan daging. Aduk perlahan.</li><li>Kecilkan api. Masak dengan sabar (4-8 jam) hingga santan mengering dan bumbu meresap sempurna.</li></ol>';
+                    break;
+                case 'gudeg':
+                    content = '<h3>Gudeg Nangka Muda (Step-by-Step)</h3><ol><li>Potong nangka muda dan rebus sebentar, tiriskan.</li><li>Susun nangka, telur rebus, dan bumbu (gula merah, santan kental, daun jati) dalam panci.</li><li>Masak dengan api sangat kecil dan tertutup rapat (proses di-ungkep) selama 6-12 jam hingga kuah asat dan warna cokelat pekat.</li></ol>';
+                    break;
+                case 'pempek':
+                    content = '<h3>Pempek Kapal Selam (Step-by-Step)</h3><ol><li>Campurkan daging ikan giling (tenggiri) dan air dingin. Bumbui dengan garam dan gula.</li><li>Tambahkan sagu sedikit demi sedikit, jangan diuleni terlalu keras.</li><li>Bentuk adonan menjadi mangkuk, isi dengan satu butir telur mentah, lalu tutup rapat.</li><li>Rebus hingga mengapung. Sajikan dengan kuah Cuko pedas-manis.</li></ol>';
+                    break;
+                case 'satelilit':
+                    content = '<h3>Sate Lilit Bali (Step-by-Step)</h3><ol><li>Campurkan daging cincang (ikan/ayam) dengan bumbu **basa genep** (bumbu dasar Bali) dan parutan kelapa.</li><li>Ambil batang serai, lilitkan adonan daging di sekelilingnya.</li><li>Panggang di atas bara api panas hingga matang, bolak-balik agar tidak gosong.</li></ol>';
+                    break;
+                case 'coto':
+                    content = '<h3>Coto Makassar (Step-by-Step)</h3><ol><li>Rebus jeroan dan daging sapi hingga empuk. Sisihkan kaldu.</li><li>Tumis bumbu halus (campuran 40 rempah) hingga matang.</li><li>Masukkan bumbu tumis ke dalam kaldu rebusan. Tambahkan kacang tanah sangrai yang dihaluskan.</li><li>Masak hingga kuah mengental. Sajikan bersama buras/ketupat dan taburan bawang goreng.</li></ol>';
+                    break;
+                case 'nasigoreng':
+                    content = '<h3>Nasi Goreng Kampung (Step-by-Step)</h3><ol><li>Haluskan bawang merah, bawang putih, cabai, dan terasi.</li><li>Orak-arik telur dan sisihkan.</li><li>Tumis bumbu halus hingga harum.</li><li>Masukkan nasi dingin dan kecap manis. Aduk rata dengan api besar hingga panas. Campurkan telur orak-arik.</li></ol>';
+                    break;
+
+                // --- RESEP MINUMAN ---
+                case 'sarabba':
+                    content = '<h3>Cara Membuat Minuman Sarabba Khas Makassar</h3><ol><li>Rebus air, jahe bakar/geprek, dan gula merah hingga larut dan mendidih.</li><li>Masukkan santan kental, aduk cepat agar santan tidak pecah.</li><li>Tambahkan merica bubuk dan sedikit kayu manis. Angkat sebelum mendidih sempurna.</li><li>Saring. Sajikan hangat. Tambahkan kuning telur mentah jika suka, aduk cepat saat kuah masih panas.</li></ol>';
+                    break;
+                case 'wedanguwuh':
+                    content = '<h3>Resep Minuman Hangat Wedang Uwuh</h3><ol><li>Rebus air hingga mendidih.</li><li>Masukkan semua bahan rempah (jahe geprek, kayu secang, daun pala, cengkeh, dlsb.).</li><li>Didihkan sebentar hingga air berwarna merah.</li><li>Angkat, saring, lalu tuang ke gelas yang sudah diisi gula batu. Nikmati selagi hangat.</li></ol>';
+                    break;
+                case 'wedangronde':
+                    content = '<h3>Resep Wedang Ronde Komplit dan Hangat</h3><ol><li> Kuah Jahe: Rebus air, jahe geprek, gula merah, dan serai hingga wangi.</li><li>**Ronde: Campur tepung ketan, air hangat, sedikit garam, bentuk bola-bola kecil. Rebus hingga mengapung.</li><li> Sajikan: Taruh ronde di mangkuk, siram dengan kuah jahe, tambahkan kacang sangrai, roti tawar, dan kolang-kaling.</li></ol>';
+                    break;
+                case 'bajigur':
+                    content = '<h3>Resep Bajigur Hangat Khas Sunda</h3><ol><li>Rebus santan dengan gula aren dan jahe geprek. Aduk terus agar santan tidak pecah.</li><li>Tambahkan daun pandan dan sedikit garam. Masak hingga gula larut dan mendidih.</li><li>Sajikan hangat. Biasa dinikmati bersama sedikit irisan kolang-kaling atau tape.</li></ol>';
+                    break;
+                case 'espisangijo':
+                    content = '<h3>Resep Es Pisang Ijo Autentik Makassar</h3><ol><li>Kukus pisang raja. Dinginkan.</li><li> Kulit: Campur tepung, santan, dan pewarna hijau/air daun suji. Masak hingga kalis.</li><li>Bungkus pisang kukus dengan adonan kulit. Kukus kembali hingga matang. Dinginkan.</li><li> Sajikan: Taruh potongan pisang ijo, bubur sumsum, sirup merah, dan es serut di mangkuk.</li></ol>';
+                    break;
+                case 'escendol':
+                    content = '<h3>Resep Es Cendol Gula Merah Kental</h3><ol><li>Kuah Gula: Rebus gula merah dan air hingga kental, saring.</li><li> Kuah Santan: Masak santan, daun pandan, dan sedikit garam hingga mendidih.</li><li> Sajikan: Taruh cendol di mangkuk, tambahkan es serut, siram dengan kuah gula dan kuah santan.</li></ol>';
+                    break;
+                default:
+                    content = '<p>Silakan klik salah satu nama resep di atas untuk melihat langkah-langkahnya.</p>';
+            }
+            detailBox.innerHTML = content;
+            detailBox.classList.add('active-detail');
+        }
+
+        // --- FUNGSI SEARCH & FILTER (Logika pencarian/filter) ---
+        document.addEventListener('DOMContentLoaded', () => {
+            const searchInput = document.querySelector('.search-input-wrapper input');
+            const filterButtons = document.querySelectorAll('.filter-buttons button');
+            const galleryItems = document.querySelectorAll('.gallery-grid .gallery-item');
+
+            let activeFilter = 'Semua';
+
+            function filterAndSearchGallery() {
+                const query = searchInput.value.toLowerCase().trim();
+                
+                galleryItems.forEach(item => {
+                    const category = item.getAttribute('data-category');
+                    const title = item.querySelector('h3').textContent.toLowerCase();
+                    const region = item.querySelector('.region').textContent.toLowerCase();
+
+                    // 1. Cek Filter Kategori
+                    const categoryMatch = activeFilter === 'Semua' || category === activeFilter.toLowerCase();
+                    
+                    // 2. Cek Pencarian
+                    const searchMatch = title.includes(query) || region.includes(query);
+
+                    // Tampilkan item jika kedua kondisi terpenuhi
+                    if (categoryMatch && searchMatch) {
+                        item.classList.remove('hidden');
+                    } else {
+                        item.classList.add('hidden');
+                    }
+                });
+            }
+
+            // Event Listener: Ketika ada input (ketik) di search bar
+            searchInput.addEventListener('keyup', filterAndSearchGallery);
+
+            // Event Listener: Ketika tombol filter di klik
+            filterButtons.forEach(button => {
+                button.addEventListener('click', function() {
+                    filterButtons.forEach(btn => btn.classList.remove('active'));
+                    this.classList.add('active');
+
+                    activeFilter = this.textContent;
+                    filterAndSearchGallery();
+                });
+            });
+
+            // Jalankan filter saat halaman dimuat (untuk memastikan filter 'Semua' aktif)
+            filterAndSearchGallery();
+        });
+    </script>
+</body>
+</html>
